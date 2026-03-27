@@ -120,16 +120,16 @@ Simulates adding a new film to the catalog through a staging-to-production workf
 
 ### Query Summary
 
-| Query | Business Question | Key Finding |
-|---|---|---|
-| Q8 | Top 10 longest films | 10 films tied at 185 minutes |
-| Q9 | Customers with 10+ rentals | 599 active customers qualify |
-| Q10 | Avg rental rate by rating | PG-13 highest at $3.17 |
-| Q11 | Top 5 cities by customers | Lethbridge, Canada leads with 21 |
-| Q12 | Revenue per staff member | Jon Stephens $31,059 vs Mike Hillyer $30,257 |
-| Q13 | Top 10 most rented films | Bucket Brotherhood leads at 34 rentals |
-| Q14 | Highest spending customer | Eleanor Hunt — 46 rentals |
-| Q15 | Never rented films | 20 dead stock candidates identified |
+| Business Question | Key Finding |
+|---|---|
+| Top 10 longest films | 10 films tied at 185 minutes |
+| Customers with 10+ rentals | 599 active customers qualify |
+| Avg rental rate by rating | PG-13 highest at $3.17 |
+| Top 5 cities by customers | Lethbridge, Canada leads with 21 |
+| Revenue per staff member | Jon Stephens $31,059 vs Mike Hillyer $30,257 |
+| Top 10 most rented films | Bucket Brotherhood leads at 34 rentals |
+| Highest spending customer | Eleanor Hunt — 46 rentals |
+| Never rented films | 20 dead stock candidates identified |
 
 ---
 
