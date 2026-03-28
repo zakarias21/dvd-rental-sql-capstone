@@ -165,8 +165,8 @@ Metabase was chosen for three reasons:
 
 ### Dashboards Built
 
-| Movies & Rentals [view](Dashboards/DVD Rental Dashboard 1.pdf)
-| Staff & Revenue [view](Dashboards/DVD Rental Dashboard 2.pdf)
+| Movies & Rentals
+| Staff & Revenue
 ---
 
 ## How to Run
