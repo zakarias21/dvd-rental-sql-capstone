@@ -59,11 +59,10 @@ dvd-rental-sql-capstone/
 │
 ├── results/
 ├── dashboards/
-│   ├── movies_and_rentals.png
-│   ├── staff_and_revenue.png
-│   └── case_study.png
-│
-└── README.md
+    ├── movies_and_rentals.png
+    ├── staff_and_revenue.png
+    └── case_study.png
+
 ```
 
 ---
